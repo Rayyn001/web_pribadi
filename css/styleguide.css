@@ -1,0 +1,6 @@
+:root {
+  --size-radius-full: 9999px;
+}
+/* :root mendefinisikan variabel global; 
+--size-radius-full: 9999px membuat radius sangat besar sehingga 
+elemen tampak bulat, dan dipanggil di stylesheet dengan var(--size-radius-full). */
